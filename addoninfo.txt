@@ -1,0 +1,8 @@
+"AddonInfo"
+{
+	"addontitle"        "Hit Numbers VScript"
+	"addonversion"      "1.0"
+	"addonauthor"       "Nicolas"
+	"addondescription"  "Damage numbers using instructor hint"
+	"addonURL"          ""
+}

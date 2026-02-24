@@ -1,0 +1,1 @@
+IncludeScript( "hitnums", getroottable() );
